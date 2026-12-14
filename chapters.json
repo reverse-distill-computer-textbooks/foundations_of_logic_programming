@@ -1,0 +1,32 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Declarative Semantics",
+    "part": "1984 edition · Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Procedural Semantics",
+    "part": "1984 edition · Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Negation",
+    "part": "1984 edition · Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Perpetual Processes",
+    "part": "1984 edition · Chapters"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Notation and review",
+    "part": "Guide"
+  }
+]
